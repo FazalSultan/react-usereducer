@@ -1,0 +1,56 @@
+.main-container {
+  padding: 50px;
+  height: fit-content;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+.form-content {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+input[type="text"] {
+  height: 40px;
+  border-radius: 8px;
+  width: 240px;
+  padding-inline: 7px;
+}
+.form-content button {
+  background-color: green;
+  color: white;
+  border-radius: 8px;
+  height: 40px;
+  padding-inline: 12px;
+}
+
+th,
+td {
+  border: 1px solid black;
+  padding: 15px;
+}
+
+.action-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 7px;
+}
+div > button {
+  color: black;
+  background-color: yellow;
+  border-radius: 8px;
+  height: 30px;
+  padding-inline: 10px;
+  border: none;
+  outline: 1px solid gray;
+}
+div > button:nth-child(2) {
+  color: white;
+  background-color: red;
+  border-radius: 8px;
+  height: 30px;
+  padding-inline: 10px;
+}
